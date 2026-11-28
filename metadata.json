@@ -1,0 +1,6 @@
+{
+  "name": "Botanica Glavaticevo Resort",
+  "description": "Ultra-luxury villas blended into the pristine botanical reserve of the Glavaticevo valley and Neretva River canyon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
